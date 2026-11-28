@@ -1,0 +1,140 @@
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+22,228,5098,110696348,703954020,3
+23,218,5217,111015663,736981953,3
+24,10023,5414,111334974,770099046,4
+ setseed 
+---------
+ 
+(1 row)
+
+jq: error (at <stdin>:2): Cannot index string with string "id"
+{
+  "production_db_up": true,
+  "production_volume_exists": true,
+  "production_volume_backups": 4,
+  "staging_volume_backups": 0,
+  "dumps_on_volume": 24,
+  "plakar_snapshots": 0,
+  "plakar_store_bytes": 0,
+  "plakar_packfiles": 0
+}
+run a-scoped-token finished: /opt/lab/results/a-scoped-token

@@ -1,0 +1,12 @@
+{
+  "snapshot": "975b709e",
+  "restore_exit": 0,
+  "ko_lines": 0,
+  "fingerprint_matches_last_backup": true,
+  "app_user_reservations": "648000",
+  "new_volume_ms": 1319,
+  "find_snapshot_ms": 2336,
+  "restore_ms": 9379,
+  "verify_ms": 2382,
+  "total_ms": 15416
+}

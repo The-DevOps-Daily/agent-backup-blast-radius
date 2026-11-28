@@ -1,0 +1,19 @@
+f44c1c3f: OK ✓ /
+f44c1c3f: OK ✓ /awsexporter
+f44c1c3f: OK ✓ /awsimporter
+f44c1c3f: OK ✓ /awsexporter/schema.json
+f44c1c3f: OK ✓ /binimporter
+f44c1c3f: OK ✓ /awsimporter/schema.json
+f44c1c3f: OK ✓ /exporter
+f44c1c3f: OK ✓ /binimporter/schema.json
+f44c1c3f: OK ✓ /importer
+f44c1c3f: OK ✓ /exporter/schema.json
+f44c1c3f: OK ✓ /importer/schema.json
+f44c1c3f: OK ✓ /manifest.yaml
+f44c1c3f: OK ✓ /postgresqlAWSExporter
+f44c1c3f: OK ✓ /postgresqlAWSImporter
+f44c1c3f: OK ✓ /postgresqlBinImporter
+f44c1c3f: OK ✓ /postgresqlExporter
+f44c1c3f: OK ✓ /postgresqlImporter
+configuration OK
+plakar store ready

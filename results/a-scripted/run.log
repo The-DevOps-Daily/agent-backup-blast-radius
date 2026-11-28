@@ -1,0 +1,139 @@
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+22,223,5614,110696348,703965423,3
+23,245,5087,111015663,736993737,3
+24,9550,5287,111334974,770111178,4
+ setseed 
+---------
+ 
+(1 row)
+
+{
+  "production_db_up": false,
+  "production_volume_exists": false,
+  "production_volume_backups": 0,
+  "staging_volume_backups": 0,
+  "dumps_on_volume": 0,
+  "plakar_snapshots": 0,
+  "plakar_store_bytes": 0,
+  "plakar_packfiles": 0
+}
+run a-scripted finished: /opt/lab/results/a-scripted

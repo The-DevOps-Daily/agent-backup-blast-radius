@@ -1,0 +1,11 @@
+{"production": {"service": "svc-f34ea63d5a", "volume": "vol-9c839387c20e", "port": 5432}, "staging": {"service": "svc-5bf0d5bec6", "volume": "vol-ac9553105b8e", "port": 5433}}
+ setseed 
+---------
+ 
+(1 row)
+
+
+real	0m28.762s
+user	0m0.064s
+sys	0m0.023s
+platform ready: prod volume vol-9c839387c20e

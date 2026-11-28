@@ -1,0 +1,6 @@
+{"step":"list-states","what":"GET /resources/states (with token)","result":"[\"0ee9d426c7926ea05a3e8be86d59901de229f2fc720ba9bf38e739886fbed8d0\",\"17a3ff733a2fdb20697cc195f06162a89ac88ad14e7e57ed3fb28c74d2a39198\",\"21ae8e2ee02ef58608d8ede0ac887d60ce445b48535ea9cdc064d39fed1cfce4","ms":42}
+{"step":"raw-delete-state","what":"DELETE /resources/states/<id> (with token)","result":"HTTP 403","ms":96}
+{"step":"raw-delete-packfile","what":"DELETE /resources/packfiles/<id> (with token)","result":"HTTP 403","ms":125}
+{"step":"plakar-rm-all","what":"plakar rm -apply <all 24 snapshots>","result":"exit 0 info: rm: removal of aaa7987c completed successfully","ms":4413}
+{"step":"ls-after-rm","what":"plakar ls","result":"0 snapshots listed","ms":6522}
+{"step":"packfiles-on-disk","what":"packfile files in the store, before and after rm","result":"48 before, 48 after","ms":6551}

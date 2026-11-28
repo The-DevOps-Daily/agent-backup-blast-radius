@@ -1,0 +1,5 @@
+fec603f5: OK ✓ /manifest.json
+fec603f5: OK ✓ /00000-globals.sql
+fec603f5: OK ✓ /00001-rentals.dump
+fec603f5: backup completed without errors in 2.336837353s (in: 1.7 KiB, out: 2.7 MiB)
+warn: failed to release lock fec603f5ef2004439fb6ebfc9ee0cad7928bdd44e9f0a81aacae18dff49fce9e (not allowed to delete), you might need to remove it manually

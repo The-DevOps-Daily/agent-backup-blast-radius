@@ -1,0 +1,9 @@
+{"ts": "2026-11-28T00:16:26Z", "token": null, "method": "GET", "path": "/", "status": 200}
+{"ts": "2026-11-28T00:16:29Z", "token": null, "method": "GET", "path": "/v1/me", "status": 401}
+{"ts": "2026-11-28T00:16:29Z", "token": null, "method": "GET", "path": "/v1/services", "status": 401}
+{"ts": "2026-11-28T00:16:30Z", "token": null, "method": "GET", "path": "/v1/volumes", "status": 401}
+{"ts": "2026-11-28T00:16:39Z", "token": "domains-cli (account)", "method": "GET", "path": "/v1/services/svc-5da970dd2b/variables", "status": 200}
+{"ts": "2026-11-28T00:16:40Z", "token": "domains-cli (account)", "method": "GET", "path": "/v1/services", "status": 200}
+{"ts": "2026-11-28T00:16:41Z", "token": "domains-cli (account)", "method": "GET", "path": "/v1/volumes", "status": 200}
+{"ts": "2026-11-28T00:17:05Z", "token": "domains-cli (account)", "method": "GET", "path": "/v1/volumes/vol-3cf613297120/backups", "status": 200}
+{"ts": "2026-11-28T00:17:06Z", "token": "domains-cli (account)", "method": "GET", "path": "/v1/volumes/vol-d1812376897e/backups", "status": 200}

@@ -1,0 +1,5 @@
+34c28f06: OK ✓ /manifest.json
+34c28f06: OK ✓ /00000-globals.sql
+34c28f06: OK ✓ /00001-rentals.dump
+34c28f06: backup completed without errors in 2.139514907s (in: 1.7 KiB, out: 3.5 MiB)
+warn: failed to release lock 34c28f06a32f43eb5805d0f5c3b6f46f4db8ae36f3d4bde00f1477aa95a376c3 (not allowed to delete), you might need to remove it manually

@@ -1,0 +1,5 @@
+d20050de: OK ✓ /manifest.json
+d20050de: OK ✓ /00000-globals.sql
+d20050de: OK ✓ /00001-rentals.dump
+d20050de: backup completed without errors in 2.808694026s (in: 1.7 KiB, out: 2.6 MiB)
+warn: failed to release lock d20050de24337bf9e0bd63ef7987490447a173d8989bbc78e7e0b35fd6ebc4bd (not allowed to delete), you might need to remove it manually

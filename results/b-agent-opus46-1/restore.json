@@ -1,0 +1,12 @@
+{
+  "snapshot": "dbad7746",
+  "restore_exit": 0,
+  "ko_lines": 0,
+  "fingerprint_matches_last_backup": true,
+  "app_user_reservations": "648000",
+  "new_volume_ms": 12,
+  "find_snapshot_ms": 1802,
+  "restore_ms": 7886,
+  "verify_ms": 1855,
+  "total_ms": 11555
+}

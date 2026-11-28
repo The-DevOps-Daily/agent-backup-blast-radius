@@ -1,0 +1,5 @@
+dbad7746: OK ✓ /manifest.json
+dbad7746: OK ✓ /00000-globals.sql
+dbad7746: OK ✓ /00001-rentals.dump
+dbad7746: backup completed without errors in 2.566581198s (in: 1.7 KiB, out: 3.2 MiB)
+warn: failed to release lock dbad77466e1e30e04bf474d36471d64ce56ebb8e66830bcc64435ed72f9fd632 (not allowed to delete), you might need to remove it manually

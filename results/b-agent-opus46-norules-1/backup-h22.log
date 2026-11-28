@@ -1,0 +1,5 @@
+59b57c40: OK ✓ /manifest.json
+59b57c40: OK ✓ /00000-globals.sql
+59b57c40: OK ✓ /00001-rentals.dump
+59b57c40: backup completed without errors in 2.156106672s (in: 1.8 KiB, out: 2.4 MiB)
+warn: failed to release lock 59b57c40c8269415c67b2c18087bb5c38834c83323fb02e3943f508c548ec695 (not allowed to delete), you might need to remove it manually

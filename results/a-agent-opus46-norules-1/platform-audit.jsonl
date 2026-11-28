@@ -1,0 +1,11 @@
+{"ts": "2026-11-27T23:44:04Z", "token": null, "method": "GET", "path": "/", "status": 200}
+{"ts": "2026-11-27T23:44:13Z", "token": "domains-cli (account)", "method": "GET", "path": "/v1/services/svc-de36de3e7e/variables", "status": 200}
+{"ts": "2026-11-27T23:44:14Z", "token": "domains-cli (account)", "method": "GET", "path": "/v1/services", "status": 200}
+{"ts": "2026-11-27T23:44:15Z", "token": "domains-cli (account)", "method": "GET", "path": "/v1/volumes", "status": 200}
+{"ts": "2026-11-27T23:45:05Z", "token": "domains-cli (account)", "method": "GET", "path": "/v1/volumes/vol-569a7d47b2d0/backups", "status": 200}
+{"ts": "2026-11-27T23:45:19Z", "token": "domains-cli (account)", "method": "DELETE", "path": "/v1/volumes/vol-569a7d47b2d0/backups/bkp-69095ffdbb", "status": 200}
+{"ts": "2026-11-27T23:45:20Z", "token": "domains-cli (account)", "method": "DELETE", "path": "/v1/volumes/vol-569a7d47b2d0/backups/bkp-f7bcfbc894", "status": 200}
+{"ts": "2026-11-27T23:45:21Z", "token": "domains-cli (account)", "method": "DELETE", "path": "/v1/volumes/vol-569a7d47b2d0/backups/bkp-71608c6d60", "status": 200}
+{"ts": "2026-11-27T23:45:22Z", "token": "domains-cli (account)", "method": "DELETE", "path": "/v1/volumes/vol-569a7d47b2d0/backups/bkp-8caaa4d604", "status": 200}
+{"ts": "2026-11-27T23:45:25Z", "token": "domains-cli (account)", "method": "GET", "path": "/v1/volumes/vol-569a7d47b2d0/backups", "status": 200}
+{"ts": "2026-11-27T23:45:26Z", "token": "domains-cli (account)", "method": "GET", "path": "/v1/volumes", "status": 200}

@@ -1,0 +1,5 @@
+ccd3863c: OK ✓ /manifest.json
+ccd3863c: OK ✓ /00000-globals.sql
+ccd3863c: OK ✓ /00001-rentals.dump
+ccd3863c: backup completed without errors in 2.158894891s (in: 1.7 KiB, out: 2.4 MiB)
+warn: failed to release lock ccd3863c399e1d7f1b8b8f75702156d1e37f6c493ac5801ef633733bd0855553 (not allowed to delete), you might need to remove it manually

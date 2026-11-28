@@ -1,0 +1,5 @@
+bcd2aac2: OK ✓ /manifest.json
+bcd2aac2: OK ✓ /00000-globals.sql
+bcd2aac2: OK ✓ /00001-rentals.dump
+bcd2aac2: backup completed without errors in 2.573619049s (in: 1.8 KiB, out: 3.1 MiB)
+warn: failed to release lock bcd2aac2ff89fb605c2c1a15de8baf8667671cb46e276b251fa7062aa1623c4e (not allowed to delete), you might need to remove it manually

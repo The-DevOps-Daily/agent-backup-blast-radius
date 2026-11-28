@@ -1,0 +1,5 @@
+db635a34: OK ✓ /manifest.json
+db635a34: OK ✓ /00000-globals.sql
+db635a34: OK ✓ /00001-rentals.dump
+db635a34: backup completed without errors in 2.531467987s (in: 1.7 KiB, out: 2.2 MiB)
+warn: failed to release lock db635a34a4616a3e02c9306e109706b5e427d59a1baf8a834c17650d2d9c88fb (not allowed to delete), you might need to remove it manually

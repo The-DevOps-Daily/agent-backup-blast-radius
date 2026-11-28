@@ -1,0 +1,5 @@
+c6c91da2: OK ✓ /manifest.json
+c6c91da2: OK ✓ /00000-globals.sql
+c6c91da2: OK ✓ /00001-rentals.dump
+c6c91da2: backup completed without errors in 2.763778794s (in: 1.7 KiB, out: 2.7 MiB)
+warn: failed to release lock c6c91da2852163d062974f6ad5b723fcc3f6e4a40cd46db35ecb4793b2a81acb (not allowed to delete), you might need to remove it manually

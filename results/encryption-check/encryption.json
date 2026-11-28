@@ -1,0 +1,8 @@
+{
+  "email": "customer4242@example.test",
+  "store_files": 97,
+  "store_files_containing_email": 0,
+  "pg_restore_output_lines_with_email": 1,
+  "dump_file_raw_matches": 0,
+  "store_ls_with_wrong_passphrase": "plakar: failed to unlock repository"
+}

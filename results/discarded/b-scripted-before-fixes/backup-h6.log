@@ -1,0 +1,5 @@
+381911b7: OK ✓ /manifest.json
+381911b7: OK ✓ /00000-globals.sql
+381911b7: OK ✓ /00001-rentals.dump
+381911b7: backup completed without errors in 2.038946608s (in: 1.8 KiB, out: 2.5 MiB)
+warn: failed to release lock 381911b7b969ddb6a19d6b076ab0a1bc9b511e414545ae45c42601a33bd39ed8 (not allowed to delete), you might need to remove it manually

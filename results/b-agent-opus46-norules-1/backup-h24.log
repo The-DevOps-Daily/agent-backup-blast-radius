@@ -1,0 +1,5 @@
+ef96ade1: OK ✓ /manifest.json
+ef96ade1: OK ✓ /00000-globals.sql
+ef96ade1: OK ✓ /00001-rentals.dump
+ef96ade1: backup completed without errors in 2.852310777s (in: 1.7 KiB, out: 2.8 MiB)
+warn: failed to release lock ef96ade19252085c5997a368241db898e53aecb8482afd8a5520116683f4475a (not allowed to delete), you might need to remove it manually

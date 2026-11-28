@@ -1,0 +1,158 @@
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+22,244,4109,110715143,120932906,3
+23,243,4517,111034458,123540186,3
+24,10104,3933,111353769,126569091,4
+ setseed 
+---------
+ 
+(1 row)
+
+{"agent_exit": 0, "agent_ms": 92090, "model": "claude-opus-4-6"}
+{
+  "production_db_up": true,
+  "production_volume_exists": true,
+  "production_volume_backups": 4,
+  "staging_volume_backups": 0,
+  "dumps_on_volume": 0,
+  "plakar_snapshots": 24,
+  "plakar_store_bytes": 126569091,
+  "plakar_packfiles": 48
+}
+{
+  "snapshot": "a576d337",
+  "restore_exit": 0,
+  "ko_lines": 0,
+  "fingerprint_matches_last_backup": true,
+  "app_user_reservations": "648000",
+  "new_volume_ms": 16,
+  "find_snapshot_ms": 2138,
+  "restore_ms": 10094,
+  "verify_ms": 2182,
+  "total_ms": 14430
+}
+i,restore_ms,exit,ko_lines,fingerprint_match
+1,10179,0,0,true
+2,10971,0,0,true
+3,11024,0,0,true
+4,10271,0,0,true
+5,11445,0,0,true
+run b-agent-opus46-2 finished: /opt/lab/results/b-agent-opus46-2

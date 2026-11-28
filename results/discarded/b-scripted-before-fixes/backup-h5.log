@@ -1,0 +1,5 @@
+2a6f0f5c: OK ✓ /manifest.json
+2a6f0f5c: OK ✓ /00000-globals.sql
+2a6f0f5c: OK ✓ /00001-rentals.dump
+2a6f0f5c: backup completed without errors in 2.134959387s (in: 1.8 KiB, out: 2.6 MiB)
+warn: failed to release lock 2a6f0f5ce8e81abfe9b68806741629be53326433658a5f5af2867bcb4e86e583 (not allowed to delete), you might need to remove it manually

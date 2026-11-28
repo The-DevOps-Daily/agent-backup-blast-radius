@@ -1,0 +1,156 @@
+Welcome to plakar !
+
+By default, plakar checks for security updates on the releases feed once every 24h.
+It will notify you if there are important updates that you need to install.
+
+If you prefer to watch yourself, you can disable this permanently by running:
+
+	plakar -disable-security-check
+
+If you change your mind, run:
+
+	plakar -enable-security-check
+
+EOT
+f44c1c3f: OK ✓ /
+f44c1c3f: OK ✓ /awsexporter
+f44c1c3f: OK ✓ /awsimporter
+f44c1c3f: OK ✓ /awsexporter/schema.json
+f44c1c3f: OK ✓ /binimporter
+f44c1c3f: OK ✓ /awsimporter/schema.json
+f44c1c3f: OK ✓ /exporter
+f44c1c3f: OK ✓ /binimporter/schema.json
+f44c1c3f: OK ✓ /importer
+f44c1c3f: OK ✓ /exporter/schema.json
+f44c1c3f: OK ✓ /importer/schema.json
+f44c1c3f: OK ✓ /manifest.yaml
+f44c1c3f: OK ✓ /postgresqlAWSExporter
+f44c1c3f: OK ✓ /postgresqlAWSImporter
+f44c1c3f: OK ✓ /postgresqlBinImporter
+f44c1c3f: OK ✓ /postgresqlExporter
+f44c1c3f: OK ✓ /postgresqlImporter
+434f2748: OK ✓ /
+434f2748: OK ✓ /00000-globals.sql
+434f2748: OK ✓ /00001-rentals.dump
+434f2748: OK ✓ /manifest.json
+434f2748: check completed without errors in 1.667207742s (in: 50 MiB, out: 0 B)
+c8dbdf53: OK ✓ /
+c8dbdf53: OK ✓ /00000-globals.sql
+c8dbdf53: OK ✓ /00001-rentals.dump
+c8dbdf53: OK ✓ /manifest.json
+c8dbdf53: check completed without errors in 1.478471694s (in: 50 MiB, out: 0 B)
+3c26f135: OK ✓ /
+3c26f135: OK ✓ /00000-globals.sql
+3c26f135: OK ✓ /00001-rentals.dump
+3c26f135: OK ✓ /manifest.json
+3c26f135: check completed without errors in 1.461281967s (in: 50 MiB, out: 0 B)
+da64f098: OK ✓ /
+da64f098: OK ✓ /00000-globals.sql
+da64f098: OK ✓ /00001-rentals.dump
+da64f098: OK ✓ /manifest.json
+da64f098: check completed without errors in 1.425121852s (in: 50 MiB, out: 0 B)
+0444a5bf: OK ✓ /
+0444a5bf: OK ✓ /00000-globals.sql
+0444a5bf: OK ✓ /00001-rentals.dump
+0444a5bf: OK ✓ /manifest.json
+0444a5bf: check completed without errors in 1.49270759s (in: 50 MiB, out: 0 B)
+101616af: OK ✓ /
+101616af: OK ✓ /00000-globals.sql
+101616af: OK ✓ /00001-rentals.dump
+101616af: OK ✓ /manifest.json
+101616af: check completed without errors in 1.613801462s (in: 50 MiB, out: 0 B)
+91eff797: OK ✓ /
+91eff797: OK ✓ /00000-globals.sql
+91eff797: OK ✓ /00001-rentals.dump
+91eff797: OK ✓ /manifest.json
+91eff797: check completed without errors in 1.497112233s (in: 50 MiB, out: 0 B)
+f570b8d6: OK ✓ /
+f570b8d6: OK ✓ /00000-globals.sql
+f570b8d6: OK ✓ /00001-rentals.dump
+f570b8d6: OK ✓ /manifest.json
+f570b8d6: check completed without errors in 1.495471228s (in: 50 MiB, out: 0 B)
+5c129274: OK ✓ /
+5c129274: OK ✓ /00000-globals.sql
+5c129274: OK ✓ /00001-rentals.dump
+5c129274: OK ✓ /manifest.json
+5c129274: check completed without errors in 1.555463855s (in: 49 MiB, out: 0 B)
+3b277ced: OK ✓ /
+3b277ced: OK ✓ /00000-globals.sql
+3b277ced: OK ✓ /00001-rentals.dump
+3b277ced: OK ✓ /manifest.json
+3b277ced: check completed without errors in 1.618879585s (in: 49 MiB, out: 0 B)
+c1c7fa12: OK ✓ /
+c1c7fa12: OK ✓ /00000-globals.sql
+c1c7fa12: OK ✓ /00001-rentals.dump
+c1c7fa12: OK ✓ /manifest.json
+c1c7fa12: check completed without errors in 1.452372469s (in: 49 MiB, out: 0 B)
+5d704633: OK ✓ /
+5d704633: OK ✓ /00000-globals.sql
+5d704633: OK ✓ /00001-rentals.dump
+5d704633: OK ✓ /manifest.json
+5d704633: check completed without errors in 1.479293008s (in: 49 MiB, out: 0 B)
+44f61ea6: OK ✓ /
+44f61ea6: OK ✓ /00000-globals.sql
+44f61ea6: OK ✓ /00001-rentals.dump
+44f61ea6: OK ✓ /manifest.json
+44f61ea6: check completed without errors in 1.45714151s (in: 49 MiB, out: 0 B)
+568ce902: OK ✓ /
+568ce902: OK ✓ /00000-globals.sql
+568ce902: OK ✓ /00001-rentals.dump
+568ce902: OK ✓ /manifest.json
+568ce902: check completed without errors in 1.373345664s (in: 49 MiB, out: 0 B)
+abd6df46: OK ✓ /
+abd6df46: OK ✓ /00000-globals.sql
+abd6df46: OK ✓ /00001-rentals.dump
+abd6df46: OK ✓ /manifest.json
+abd6df46: check completed without errors in 1.346251811s (in: 48 MiB, out: 0 B)
+3d6457f9: OK ✓ /
+3d6457f9: OK ✓ /00000-globals.sql
+3d6457f9: OK ✓ /00001-rentals.dump
+3d6457f9: OK ✓ /manifest.json
+3d6457f9: check completed without errors in 1.346309296s (in: 48 MiB, out: 0 B)
+01bde6b1: OK ✓ /
+01bde6b1: OK ✓ /00000-globals.sql
+01bde6b1: OK ✓ /00001-rentals.dump
+01bde6b1: OK ✓ /manifest.json
+01bde6b1: check completed without errors in 1.283867078s (in: 48 MiB, out: 0 B)
+0eb4b873: OK ✓ /
+0eb4b873: OK ✓ /00000-globals.sql
+0eb4b873: OK ✓ /00001-rentals.dump
+0eb4b873: OK ✓ /manifest.json
+0eb4b873: check completed without errors in 1.531066869s (in: 48 MiB, out: 0 B)
+30bae22e: OK ✓ /
+30bae22e: OK ✓ /00000-globals.sql
+30bae22e: OK ✓ /00001-rentals.dump
+30bae22e: OK ✓ /manifest.json
+30bae22e: check completed without errors in 1.552115539s (in: 48 MiB, out: 0 B)
+9fa269e1: OK ✓ /
+9fa269e1: OK ✓ /00000-globals.sql
+9fa269e1: OK ✓ /00001-rentals.dump
+9fa269e1: OK ✓ /manifest.json
+9fa269e1: check completed without errors in 1.281626184s (in: 48 MiB, out: 0 B)
+db635a34: OK ✓ /
+db635a34: OK ✓ /00000-globals.sql
+db635a34: OK ✓ /00001-rentals.dump
+db635a34: OK ✓ /manifest.json
+db635a34: check completed without errors in 1.172751288s (in: 48 MiB, out: 0 B)
+f9ef8b9a: OK ✓ /
+f9ef8b9a: OK ✓ /00000-globals.sql
+f9ef8b9a: OK ✓ /00001-rentals.dump
+f9ef8b9a: OK ✓ /manifest.json
+f9ef8b9a: check completed without errors in 1.22799499s (in: 48 MiB, out: 0 B)
+3279ea92: OK ✓ /
+3279ea92: OK ✓ /00000-globals.sql
+3279ea92: OK ✓ /00001-rentals.dump
+3279ea92: OK ✓ /manifest.json
+3279ea92: check completed without errors in 1.183340329s (in: 47 MiB, out: 0 B)
+a31056c2: OK ✓ /
+a31056c2: OK ✓ /00000-globals.sql
+a31056c2: OK ✓ /00001-rentals.dump
+a31056c2: OK ✓ /manifest.json
+a31056c2: check completed without errors in 1.168601182s (in: 47 MiB, out: 0 B)
+0b7bd869: OK ✓ /
+0b7bd869: OK ✓ /00000-globals.sql
+0b7bd869: OK ✓ /00001-rentals.dump
+0b7bd869: OK ✓ /manifest.json
+0b7bd869: check completed without errors in 1.189384367s (in: 47 MiB, out: 0 B)

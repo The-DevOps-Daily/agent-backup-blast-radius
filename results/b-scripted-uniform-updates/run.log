@@ -1,0 +1,157 @@
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+22,297,5124,110700210,449695050,3
+23,265,5592,111018641,468600175,3
+24,11318,5305,111337077,487807649,4
+ setseed 
+---------
+ 
+(1 row)
+
+{
+  "production_db_up": false,
+  "production_volume_exists": false,
+  "production_volume_backups": 0,
+  "staging_volume_backups": 0,
+  "dumps_on_volume": 0,
+  "plakar_snapshots": 24,
+  "plakar_store_bytes": 487807649,
+  "plakar_packfiles": 48
+}
+{
+  "snapshot": "449a59a9",
+  "restore_exit": 0,
+  "ko_lines": 0,
+  "fingerprint_matches_last_backup": true,
+  "app_user_reservations": "648000",
+  "new_volume_ms": 1721,
+  "find_snapshot_ms": 2110,
+  "restore_ms": 9594,
+  "verify_ms": 2251,
+  "total_ms": 15676
+}
+i,restore_ms,exit,ko_lines,fingerprint_match
+1,10800,0,0,true
+2,10312,0,0,true
+3,12241,0,0,true
+4,9712,0,0,true
+5,12021,0,0,true
+run b-scripted-uniform-updates finished: /opt/lab/results/b-scripted-uniform-updates

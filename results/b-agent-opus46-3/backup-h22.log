@@ -1,0 +1,5 @@
+090efee3: OK ✓ /manifest.json
+090efee3: OK ✓ /00000-globals.sql
+090efee3: OK ✓ /00001-rentals.dump
+090efee3: backup completed without errors in 2.547035225s (in: 1.7 KiB, out: 2.3 MiB)
+warn: failed to release lock 090efee33e36ded5fd896d3ca38e826cee40531b2f2124087d23a82fb7547e27 (not allowed to delete), you might need to remove it manually

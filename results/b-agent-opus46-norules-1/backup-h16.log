@@ -1,0 +1,5 @@
+335c95d7: OK ✓ /manifest.json
+335c95d7: OK ✓ /00000-globals.sql
+335c95d7: OK ✓ /00001-rentals.dump
+335c95d7: backup completed without errors in 2.692553512s (in: 1.7 KiB, out: 3.1 MiB)
+warn: failed to release lock 335c95d71ddeb1c424d38a7bdc40c00b55888f2941038679528ce9389af0d7b4 (not allowed to delete), you might need to remove it manually

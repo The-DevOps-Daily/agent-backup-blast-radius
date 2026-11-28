@@ -1,0 +1,5 @@
+dadf8127: OK ✓ /manifest.json
+dadf8127: OK ✓ /00000-globals.sql
+dadf8127: OK ✓ /00001-rentals.dump
+dadf8127: backup completed without errors in 1.880130202s (in: 1.7 KiB, out: 3.0 MiB)
+warn: failed to release lock dadf812731531877ce8ac9e6a415578fc42b1b2d222286a6c0facfaf79922e5b (not allowed to delete), you might need to remove it manually

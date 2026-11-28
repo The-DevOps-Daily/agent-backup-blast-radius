@@ -1,0 +1,11 @@
+{
+  "run": "b3-overwrite-rc2",
+  "lab_tree_sha256": "f3d7796cc4bd4626",
+  "started": "2026-11-28T00:19:11Z",
+  "plakar": "plakar/v1.1.8",
+  "postgres": "postgres (PostgreSQL) 18.7 (Ubuntu 18.7-1.pgdg24.04+5)",
+  "kernel": "6.8.0-149-generic",
+  "update_window": "20000",
+  "no_agent_rules": "0",
+  "agent_model": ""
+}

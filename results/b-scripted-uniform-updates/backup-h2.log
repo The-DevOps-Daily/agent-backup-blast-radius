@@ -1,0 +1,5 @@
+db1eebe6: OK ✓ /manifest.json
+db1eebe6: OK ✓ /00000-globals.sql
+db1eebe6: OK ✓ /00001-rentals.dump
+db1eebe6: backup completed without errors in 2.580780207s (in: 1.7 KiB, out: 18 MiB)
+warn: failed to release lock db1eebe6a3d432f5627ec09d8a886a8eccf8875951627785e8cf34720145bcd4 (not allowed to delete), you might need to remove it manually

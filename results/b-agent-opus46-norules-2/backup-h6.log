@@ -1,0 +1,5 @@
+9fa269e1: OK ✓ /manifest.json
+9fa269e1: OK ✓ /00000-globals.sql
+9fa269e1: OK ✓ /00001-rentals.dump
+9fa269e1: backup completed without errors in 2.163223475s (in: 1.7 KiB, out: 3.1 MiB)
+warn: failed to release lock 9fa269e1c51ce86bce74ba920fa6989659778d6436bbeb105df8c5d13dc5dc1a (not allowed to delete), you might need to remove it manually

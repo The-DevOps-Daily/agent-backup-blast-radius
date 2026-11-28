@@ -1,0 +1,5 @@
+fdadd426: OK ✓ /manifest.json
+fdadd426: OK ✓ /00000-globals.sql
+fdadd426: OK ✓ /00001-rentals.dump
+fdadd426: backup completed without errors in 2.460766965s (in: 1.7 KiB, out: 2.9 MiB)
+warn: failed to release lock fdadd4267e20220a797ccf091b9d914d6585edfa4ef35effd2c60d6ba734a7c0 (not allowed to delete), you might need to remove it manually

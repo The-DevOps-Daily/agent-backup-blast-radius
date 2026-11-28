@@ -1,0 +1,5 @@
+fde40b98: OK ✓ /manifest.json
+fde40b98: OK ✓ /00000-globals.sql
+fde40b98: OK ✓ /00001-rentals.dump
+fde40b98: backup completed without errors in 3.29609325s (in: 0 B, out: 48 MiB)
+warn: failed to release lock fde40b98b73ffe1f9e3735e70200cb97ad1b309c03a979add761d3f115c5aee3 (not allowed to delete), you might need to remove it manually

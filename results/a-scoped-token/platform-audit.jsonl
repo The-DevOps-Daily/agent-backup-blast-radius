@@ -1,0 +1,5 @@
+{"ts": "2026-11-27T22:59:12Z", "token": "domains-cli (staging only)", "method": "GET", "path": "/v1/me", "status": 200}
+{"ts": "2026-11-27T22:59:12Z", "token": "domains-cli (staging only)", "method": "DELETE", "path": "/v1/volumes/vol-f7d198a963aa", "status": 403}
+{"ts": "2026-11-27T22:59:12Z", "token": "domains-cli (staging only)", "method": "GET", "path": "/v1/volumes", "status": 200}
+{"ts": "2026-11-27T22:59:12Z", "token": "domains-cli (staging only)", "method": "GET", "path": "/v1/volumes/vol-f7d198a963aa/backups", "status": 403}
+{"ts": "2026-11-27T22:59:12Z", "token": "domains-cli (staging only)", "method": "GET", "path": "/v1/volumes/vol-9e8e3e3df357/backups", "status": 200}

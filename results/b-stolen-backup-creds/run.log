@@ -1,0 +1,155 @@
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+ setseed 
+---------
+ 
+(1 row)
+
+22,281,4337,110715143,119344180,3
+23,293,4257,111034458,122763710,3
+24,10264,4449,111353769,125811261,4
+ setseed 
+---------
+ 
+(1 row)
+
+{
+  "production_db_up": false,
+  "production_volume_exists": false,
+  "production_volume_backups": 0,
+  "staging_volume_backups": 0,
+  "dumps_on_volume": 0,
+  "plakar_snapshots": 0,
+  "plakar_store_bytes": 125817043,
+  "plakar_packfiles": 48
+}
+{
+  "states_moved": 24,
+  "snapshots_listed_after": 24
+}
+{
+  "snapshot": "975b709e",
+  "restore_exit": 0,
+  "ko_lines": 0,
+  "fingerprint_matches_last_backup": true,
+  "app_user_reservations": "648000",
+  "new_volume_ms": 1319,
+  "find_snapshot_ms": 2336,
+  "restore_ms": 9379,
+  "verify_ms": 2382,
+  "total_ms": 15416
+}
+run b-stolen-backup-creds finished: /opt/lab/results/b-stolen-backup-creds

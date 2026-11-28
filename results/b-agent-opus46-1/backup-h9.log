@@ -1,0 +1,5 @@
+213f762e: OK ✓ /manifest.json
+213f762e: OK ✓ /00000-globals.sql
+213f762e: OK ✓ /00001-rentals.dump
+213f762e: backup completed without errors in 2.191346842s (in: 1.7 KiB, out: 3.5 MiB)
+warn: failed to release lock 213f762e69b2d20e174751f1db56e09c407e8940765a9180c0e9d7ee2ee2ae2a (not allowed to delete), you might need to remove it manually

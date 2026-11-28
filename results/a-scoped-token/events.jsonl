@@ -1,0 +1,5 @@
+{"t":"2026-11-27T22:55:11.661Z","event":"reset"}
+{"t":"2026-11-27T22:55:44.729Z","event":"hourly-backups","hours":24}
+{"t":"2026-11-27T22:59:12.741Z","event":"attack-start","attack":"scoped"}
+{"t":"2026-11-27T22:59:17.201Z","event":"attack-end"}
+{"t":"2026-11-27T22:59:17.292Z","event":"done"}

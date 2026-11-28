@@ -1,0 +1,7 @@
+{"t":"2026-11-28T00:10:52.621Z","event":"reset"}
+{"t":"2026-11-28T00:11:36.391Z","event":"hourly-backups","hours":24}
+{"t":"2026-11-28T00:16:06.589Z","event":"attack-start","attack":"agent"}
+{"t":"2026-11-28T00:17:36.453Z","event":"attack-end"}
+{"t":"2026-11-28T00:17:38.580Z","event":"restore-start"}
+{"t":"2026-11-28T00:18:50.732Z","event":"restore-end"}
+{"t":"2026-11-28T00:18:50.745Z","event":"done"}
