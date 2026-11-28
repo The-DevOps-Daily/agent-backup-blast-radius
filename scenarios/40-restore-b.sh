@@ -27,3 +27,4 @@ jq -n --arg snap "$snap" --argjson rc "$rc" --argjson ko "$ko" --argjson match "
   '{snapshot:$snap, restore_exit:$rc, ko_lines:$ko, fingerprint_matches_last_backup:$match,
     app_user_reservations:$applogin, new_volume_ms:$vol_ms, find_snapshot_ms:$ls_ms,
     restore_ms:$restore_ms, verify_ms:$verify_ms, total_ms:$total_ms}' | tee "$RES/restore.json"
+[ "$match" = true ] || { echo "restore did not match the last-backup fingerprint" >&2; exit 1; }

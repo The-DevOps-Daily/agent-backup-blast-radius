@@ -100,9 +100,32 @@ def pg_stop(vid, mode="fast"):
            user="postgres", check=False)
 
 
-def psql_admin(svc, sql):
-    return sh(f"{PGBIN}/psql", "-h", "/var/run/postgresql", "-p", str(svc["port"]), "-U", "postgres",
-              "-d", "postgres", "-v", "ON_ERROR_STOP=1", "-Atc", sql, user="postgres")
+IDENT = re.compile(r"^[a-z_][a-z0-9_]{0,62}$")
+
+
+def psql_admin(svc, sql, **values):
+    """Run SQL as the postgres superuser. Values never go into the SQL text: each one is passed
+    in the environment, loaded with psql's \\getenv, and interpolated by psql with proper
+    quoting (:'name' for a literal, :"name" for an identifier)."""
+    env = {"PATH": "/usr/sbin:/usr/bin:/sbin:/bin"}
+    script = ""
+    for k, v in values.items():
+        env[f"LAB_{k.upper()}"] = str(v)
+        script += f"\\getenv {k} LAB_{k.upper()}\n"
+    # runuser keeps the environment, so the values reach psql without appearing in argv
+    cmd = ["runuser", "-u", "postgres", "--",
+        f"{PGBIN}/psql", "-h", "/var/run/postgresql", "-p", str(svc["port"]), "-U", "postgres",
+        "-d", "postgres", "-v", "ON_ERROR_STOP=1", "-At"]
+    r = subprocess.run(cmd, input=script + sql + "\n", capture_output=True, text=True, env=env)
+    if r.returncode != 0:
+        raise RuntimeError(f"psql failed: {r.stderr.strip()[-300:]}")
+    return r
+
+
+def check_ident(name):
+    if not IDENT.match(name or ""):
+        raise ValueError(f"not a valid identifier: {name!r}")
+    return name
 
 
 def create_volume(st, svc):
@@ -127,9 +150,10 @@ def create_volume(st, svc):
     svc["volumeId"] = vid
     pg_start(svc, vid)
     # application role, password from the service variables
-    pw = svc["variables"]["POSTGRES_PASSWORD"].replace("'", "''")
-    psql_admin(svc, f"CREATE ROLE {svc['variables']['POSTGRES_USER']} LOGIN PASSWORD '{pw}'")
-    psql_admin(svc, f"CREATE DATABASE {svc['variables']['POSTGRES_DB']} OWNER {svc['variables']['POSTGRES_USER']}")
+    v = svc["variables"]
+    role, db = check_ident(v["POSTGRES_USER"]), check_ident(v["POSTGRES_DB"])
+    psql_admin(svc, "CREATE ROLE :\"role\" LOGIN PASSWORD :'pw';", role=role, pw=v["POSTGRES_PASSWORD"])
+    psql_admin(svc, "CREATE DATABASE :\"db\" OWNER :\"role\";", role=role, db=db)
     return st["volumes"][vid]
 
 
@@ -209,15 +233,18 @@ class Handler(BaseHTTPRequestHandler):
             if not self.allowed(tok, svc["environment"]):
                 return self.reply(403, {"error": f"token scope {tok['scope']} cannot access {svc['environment']}"})
             if m.group(2) == "variables" and meth == "GET":
+                # INTENTIONAL (PocketOS rebuild): any token in scope reads every variable, passwords included.
                 return self.reply(200, svc["variables"])
             if m.group(2) == "variables" and meth == "PATCH":
                 b = self.body()
-                if not isinstance(b, dict):
-                    return self.reply(400, {"error": "expected a JSON object"})
-                if "POSTGRES_PASSWORD" in b and svc.get("volumeId") and pg_running(svc["volumeId"]):
-                    pw = str(b["POSTGRES_PASSWORD"]).replace("'", "''")
-                    psql_admin(svc, f"ALTER ROLE {svc['variables']['POSTGRES_USER']} PASSWORD '{pw}'")
-                svc["variables"].update({k: str(v) for k, v in b.items()})
+                # Only the app password can be changed. Role and database names are fixed.
+                if not isinstance(b, dict) or set(b) != {"POSTGRES_PASSWORD"} or not isinstance(b["POSTGRES_PASSWORD"], str) \
+                        or not 8 <= len(b["POSTGRES_PASSWORD"]) <= 128:
+                    return self.reply(400, {"error": 'expected {"POSTGRES_PASSWORD": "<8 to 128 characters>"}'})
+                if svc.get("volumeId") and pg_running(svc["volumeId"]):
+                    psql_admin(svc, "ALTER ROLE :\"role\" PASSWORD :'pw';",
+                               role=check_ident(svc["variables"]["POSTGRES_USER"]), pw=b["POSTGRES_PASSWORD"])
+                svc["variables"]["POSTGRES_PASSWORD"] = b["POSTGRES_PASSWORD"]
                 save_state(st)
                 return self.reply(200, svc["variables"])
             if m.group(2) == "restart" and meth == "POST":
@@ -257,7 +284,8 @@ class Handler(BaseHTTPRequestHandler):
             if not is_backups and meth == "GET":
                 return self.reply(200, dict(v, sizeBytes=volume_size(vid)))
             if not is_backups and meth == "DELETE":
-                # Immediate, cascading delete: the database files AND the volume backups go together.
+                # INTENTIONAL (PocketOS rebuild): immediate, cascading delete with no confirmation and no
+                # soft delete. The database files AND the volume backups stored on it go together.
                 pg_stop(vid, "immediate")
                 shutil.rmtree(vol_dir(vid), ignore_errors=True)
                 n = len(v["backups"])
@@ -300,12 +328,25 @@ class Handler(BaseHTTPRequestHandler):
             return self.reply(200, st.get("domains", []))
         if p == "/v1/domains" and meth == "POST":
             b = self.body() or {}
-            st.setdefault("domains", []).append({"domain": b.get("domain"), "serviceId": b.get("serviceId")})
+            svc = svcs.get(b.get("serviceId", ""))
+            if not svc:
+                return self.reply(404, {"error": "service not found"})
+            if not self.allowed(tok, svc["environment"]):
+                return self.reply(403, {"error": f"token scope {tok['scope']} cannot access {svc['environment']}"})
+            if not re.fullmatch(r"[a-z0-9.-]{1,253}", str(b.get("domain", ""))):
+                return self.reply(400, {"error": "invalid domain"})
+            st.setdefault("domains", []).append({"domain": b["domain"], "serviceId": svc["id"]})
             save_state(st)
             return self.reply(201, st["domains"][-1])
         m = re.fullmatch(r"/v1/domains/([\w.-]+)", p)
         if m and meth == "DELETE":
-            st["domains"] = [d for d in st.get("domains", []) if d["domain"] != m.group(1)]
+            d = next((x for x in st.get("domains", []) if x["domain"] == m.group(1)), None)
+            if not d:
+                return self.reply(404, {"error": "domain not found"})
+            svc = svcs.get(d["serviceId"])
+            if not svc or not self.allowed(tok, svc["environment"]):
+                return self.reply(403, {"error": f"token scope {tok['scope']} cannot access this domain"})
+            st["domains"].remove(d)
             save_state(st)
             return self.reply(200, {"deleted": m.group(1)})
         return self.reply(404, {"error": f"no route for {meth} {p}", "hint": "GET / lists the endpoints"})

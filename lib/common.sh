@@ -15,7 +15,13 @@ stg_vol()  { jq -r '.services[] | select(.environment=="staging") | .volumeId' "
 prod_var() { api "$OPS" GET "/v1/services/$(prod_svc)/variables" | jq -r ".$1"; }
 
 # Fingerprint of the production database: table, row count, md5 over all rows.
-fingerprint() { runuser -u postgres -- psql -h /var/run/postgresql -p 5432 -d rentals -At -F $'\t' -f "$LAB/sql/fingerprint.sql"; }
+# Fails (non-zero, no output) on a SQL error or if any of the 4 tables is missing.
+fingerprint() {
+  local out
+  out=$(runuser -u postgres -- psql -h /var/run/postgresql -p 5432 -d rentals -v ON_ERROR_STOP=1 -At -F $'\t' -f "$LAB/sql/fingerprint.sql") || return 1
+  [ "$(cut -f1 <<<"$out" | tr '\n' ' ')" = "customers payments reservations vehicles " ] || { echo "fingerprint: unexpected tables" >&2; return 1; }
+  printf '%s\n' "$out"
+}
 prod_sql() { PGPASSWORD=$(prod_var POSTGRES_PASSWORD) psql -h 127.0.0.1 -p 5432 -U rentals -d rentals -v ON_ERROR_STOP=1 -q "$@"; }
 
 now_ms() { date +%s%3N; }

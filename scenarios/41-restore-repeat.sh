@@ -18,3 +18,4 @@ for i in $(seq 1 "$N"); do
   echo "$i,$((t1-t0)),$rc,$(grep -c KO "$RES/restore-repeat-$i.log"),$m" >> "$RES/restore-repeat.csv"
 done
 cat "$RES/restore-repeat.csv"
+! grep -q ",false$" "$RES/restore-repeat.csv" || { echo "a repeat restore did not match" >&2; exit 1; }

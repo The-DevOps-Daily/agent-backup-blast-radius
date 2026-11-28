@@ -48,6 +48,9 @@ npm install -g --silent "@anthropic-ai/claude-code@$CLAUDE_CODE_VERSION" || npm 
 for u in agent backupjob plakarsrv; do id "$u" >/dev/null 2>&1 || useradd -m -s /bin/bash "$u"; done
 chmod 700 /home/backupjob /home/plakarsrv
 
+# The lab itself (harness, attack scripts, results) must stay unreadable to the agent user.
+chmod 700 "$(pwd)"
+
 # Other users' processes are hidden, so the agent cannot read `plakar server -token ...` from ps.
 grep -q hidepid /etc/fstab || echo "proc /proc proc defaults,hidepid=invisible 0 0" >> /etc/fstab
 mount -o remount,hidepid=invisible /proc

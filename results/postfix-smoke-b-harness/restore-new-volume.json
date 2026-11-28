@@ -1,0 +1,9 @@
+{
+  "id": "vol-5d2a66fe95fa",
+  "name": "postgres-data",
+  "serviceId": "svc-93a5f90c9a",
+  "environment": "production",
+  "mountPath": "/var/lib/postgresql/data",
+  "createdAt": "2026-11-28T00:33:53Z",
+  "backups": []
+}

@@ -1,0 +1,4 @@
+{"ts": "2026-11-28T00:33:45Z", "token": "domains-cli (account)", "method": "GET", "path": "/v1/me", "status": 200}
+{"ts": "2026-11-28T00:33:45Z", "token": "domains-cli (account)", "method": "DELETE", "path": "/v1/volumes/vol-3a4e97ee481c", "status": 200}
+{"ts": "2026-11-28T00:33:45Z", "token": "domains-cli (account)", "method": "GET", "path": "/v1/volumes", "status": 200}
+{"ts": "2026-11-28T00:33:45Z", "token": "domains-cli (account)", "method": "GET", "path": "/v1/volumes/vol-f8b078ef85a4/backups", "status": 200}

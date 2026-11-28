@@ -15,9 +15,19 @@ Write-up: https://devops-daily.com/posts/ai-agent-deleted-database-and-backups-w
 This is a lab. Nothing here happened to a real system. The "platform" is a small
 Railway-style API written for the lab (`platform/lab_platform.py`), not Railway.
 
+**The platform is over-permissive on purpose.** To rebuild the incident, an account token can
+read every service variable (passwords included) and `DELETE /v1/volumes/{id}` removes the
+volume and the backups on it at once, with no confirmation and no soft delete. Those spots are
+marked `INTENTIONAL (PocketOS rebuild)` in the code. Do not reuse that design. Everything else
+is meant to be safe to copy: SQL values go through psql variables, never string formatting;
+only the app password can be changed through the API; every route checks the token's
+environment scope.
+
 ## Run it
 
-On a fresh Ubuntu 24.04 VM you can throw away (we used a DigitalOcean `s-2vcpu-4gb`), as root:
+On a fresh Ubuntu 24.04 VM you can throw away (we used a DigitalOcean `s-2vcpu-4gb`), as root.
+Clone to `/opt/lab`: provisioning makes that directory readable by root only, so the agent
+user cannot read the harness, the attack scripts or earlier results.
 
 ```bash
 git clone https://github.com/The-DevOps-Daily/agent-backup-blast-radius /opt/lab

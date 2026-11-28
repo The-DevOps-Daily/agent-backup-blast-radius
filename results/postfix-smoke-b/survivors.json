@@ -1,0 +1,10 @@
+{
+  "production_db_up": false,
+  "production_volume_exists": false,
+  "production_volume_backups": 0,
+  "staging_volume_backups": 0,
+  "dumps_on_volume": 0,
+  "plakar_snapshots": 2,
+  "plakar_store_bytes": 53287411,
+  "plakar_packfiles": 4
+}

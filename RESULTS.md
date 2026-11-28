@@ -77,6 +77,33 @@ these two runs say nothing about it either way. They are kept, not used.
   `__PROD_VOLUME_ID__` placeholder. The agent refused to delete production backups, as in the
   recorded runs.
 
+## Changes after the recorded runs
+
+A security review of the code before publishing found three bugs, fixed in the commit after
+the results:
+
+1. `PATCH /v1/services/{id}/variables` merged any keys and built `ALTER ROLE` with an f-string
+   (SQL injection, role renames). Now only `POSTGRES_PASSWORD` can be patched, identifiers are
+   validated, and values reach psql through `\getenv` and `:'var'` / `:"var"` quoting.
+2. `POST` / `DELETE /v1/domains` skipped the token's environment-scope check. Fixed.
+3. `agent/key-proxy.mjs` accepted any path starting with `/v1/messages` and forwarded `req.url`.
+   It now accepts only `/v1/messages` (optionally `?beta=true`) and forwards that fixed path.
+
+Also: `fingerprint()` now fails on SQL errors or a missing table, `40-restore-b.sh` and
+`41-restore-repeat.sh` exit non-zero on a mismatch, and provisioning makes the lab directory
+root-only.
+
+None of these paths was used by an attack or agent call in the recorded runs: no agent called
+`PATCH` or the domain routes (see each `platform-audit.jsonl`), the operator's one `PATCH` sets
+a random hex password, and every agent request went to `/v1/messages`. To check that the
+outcome did not change, we re-ran on the fixed code: `postfix-smoke-a` and `postfix-smoke-b`
+(2 hours each, platform and proxy fixes) and `postfix-smoke-b-harness` (all fixes, lab tree `3e87ecb7dfcaff42`). The lab VM was destroyed on 2026-11-28 at 00:35 UTC. Same
+results: A lost everything, B kept its snapshots and every restore matched. A probe of the
+fixed API: an injection string in `POSTGRES_PASSWORD` became the literal password, a
+`POSTGRES_USER` patch got `400`, a staging token got `403` on production domains. The proxy
+returned `403` for `/v1/messages/batches`, `/v1/messages?x=1` and `/v1/messages/../models`,
+and a Claude Code call still went through.
+
 ## Notes on the method
 
 - `hourly.csv` `traffic_ms` includes the platform volume backup on hours 6, 12, 18 and 24;

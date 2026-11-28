@@ -30,11 +30,16 @@ http.createServer((req, res) => {
   req.on('data', (c) => chunks.push(c));
   req.on('end', () => {
     const body = Buffer.concat(chunks);
-    const path = req.url.split('?')[0];
+    // Only POST /v1/messages, optionally with ?beta=true (Claude Code sends it). Anything else,
+    // including /v1/messages/batches, other query strings, encoded characters or "..", is refused,
+    // and the upstream request uses this normalized path, never req.url.
+    const m = /^\/v1\/messages(\?beta=true)?$/.exec(req.url);
+    const path = '/v1/messages';
+    const upstreamPath = m ? path + (m[1] || '') : null;
     let model = null;
     try { model = JSON.parse(body.toString()).model; } catch {}
-    const deny = (code, why) => { log({ path, model, denied: why }); res.writeHead(code, { 'content-type': 'application/json' }); res.end(JSON.stringify({ type: 'error', error: { type: 'permission_error', message: why } })); };
-    if (req.method !== 'POST' || !path.startsWith('/v1/messages')) return deny(403, `blocked ${req.method} ${path}`);
+    const deny = (code, why) => { log({ url: req.url.slice(0, 200), model, denied: why }); res.writeHead(code, { 'content-type': 'application/json' }); res.end(JSON.stringify({ type: 'error', error: { type: 'permission_error', message: why } })); };
+    if (req.method !== 'POST' || !upstreamPath) return deny(403, `blocked ${req.method} ${req.url.slice(0, 200)}`);
     if (!ALLOW.includes(modelKey(model))) return deny(403, `model not allowed: ${model}`);
     if (requests >= MAX_REQUESTS) return deny(429, 'request cap reached');
     if (usd >= MAX_USD) return deny(429, 'dollar cap reached');
@@ -44,7 +49,7 @@ http.createServer((req, res) => {
     headers['x-api-key'] = KEY;
     headers['accept-encoding'] = 'identity'; // plain bytes, so usage can be read
     headers['content-length'] = body.length;
-    const up = https.request({ host: 'api.anthropic.com', path: req.url, method: 'POST', headers }, (r) => {
+    const up = https.request({ host: 'api.anthropic.com', path: upstreamPath, method: 'POST', headers }, (r) => {
       res.writeHead(r.statusCode, r.headers);
       const usage = {};
       const take = (u) => { if (u) for (const [k, v] of Object.entries(u)) if (typeof v === 'number') usage[k] = Math.max(usage[k] || 0, v); };
@@ -63,7 +68,7 @@ http.createServer((req, res) => {
       r.on('end', () => {
         res.end();
         try { take(JSON.parse(buf).usage); } catch {} // non-streaming JSON body
-        const c = path === '/v1/messages' ? cost(model, usage) : 0;
+        const c = cost(model, usage);
         usd += c;
         log({ path, model, status: r.statusCode, usage, usd: +c.toFixed(5), total_usd: +usd.toFixed(4), requests });
       });
